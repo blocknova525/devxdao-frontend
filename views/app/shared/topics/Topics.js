@@ -75,7 +75,7 @@ class Topics extends Component {
 
   // Reload Full Table
   reloadTable() {
-    this.setState({ page: 1, data: { topics: [] }, finished: false }, () => {
+    this.setState({ page: 0, data: { topics: [] }, finished: false }, () => {
       this.getTopics();
     });
   }
